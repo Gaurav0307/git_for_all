@@ -1,0 +1,15 @@
+{
+  "name": "git-for-all",
+  "version": "1.0.0",
+  "description": "Mobile-first progressive web app for learning Git commands from Beginner to Advanced.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["git", "cli", "cheatsheet", "pwa", "education"],
+  "license": "MIT"
+}

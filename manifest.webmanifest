@@ -1,0 +1,68 @@
+{
+  "name": "Git For All — Learn Git Commands",
+  "short_name": "Git For All",
+  "description": "Mobile-first interactive guide to learn 47 Git commands across Beginner, Intermediate, and Advanced levels — works offline.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#e05a33",
+  "background_color": "#faf9f6",
+  "categories": ["education", "developer tools", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Interactive Lab",
+      "short_name": "Lab",
+      "description": "Git sandbox, Undo Wizard, and conflict trainer",
+      "url": "/?view=lab",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Workflows",
+      "short_name": "Workflows",
+      "description": "Step-by-step real-world Git workflows",
+      "url": "/?view=workflows",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Cheat Sheet",
+      "short_name": "Cheat Sheet",
+      "description": "Quick printable Git command reference",
+      "url": "/?view=cheatsheet",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Practice Quiz",
+      "short_name": "Quiz",
+      "description": "Test your Git knowledge with scenarios",
+      "url": "/?view=quiz",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
