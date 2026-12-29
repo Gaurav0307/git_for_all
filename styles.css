@@ -1569,15 +1569,10 @@ code, pre, kbd { font-family: var(--font-mono); }
 }
 
 @media (min-width: 768px) {
-  body { padding-bottom: 0; }
-  .mobile-bottom-nav { display: none; }
-  .desktop-nav { display: flex; }
   .search-trigger-label, .kbd-hint { display: inline; }
   .install-app-btn { width: auto; padding: 0 11px; }
   .install-app-label { display: inline; }
-  .sw-update-banner { bottom: 24px; }
   .search-trigger-btn { height: 36px; min-width: auto; font-size: 13px; color: var(--fg-muted); }
-  .toast-container { bottom: 24px; }
   .footer-inner { flex-direction: row; align-items: center; justify-content: space-between; }
 
   /* Centered Modal Pop-up on Tablet & Desktop */
@@ -1593,6 +1588,11 @@ code, pre, kbd { font-family: var(--font-mono); }
 }
 
 @media (min-width: 1024px) {
+  body { padding-bottom: 0; }
+  .mobile-bottom-nav { display: none; }
+  .desktop-nav { display: flex; }
+  .sw-update-banner { bottom: 24px; }
+  .toast-container { bottom: 24px; }
   .hero { padding: 40px 0 36px; }
   .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 40px; }
   .git-flow-stages { grid-template-columns: minmax(0, 1fr); }

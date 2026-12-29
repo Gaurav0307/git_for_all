@@ -2,7 +2,7 @@
    Git For All — Service Worker (Offline-First PWA)
    ========================================================= */
 
-const CACHE_VERSION = 'git-for-all-v7';
+const CACHE_VERSION = 'git-for-all-v8';
 const RUNTIME_CACHE = 'git-for-all-runtime-v1';
 
 const PRECACHE_ASSETS = [
